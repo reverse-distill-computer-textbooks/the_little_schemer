@@ -1,0 +1,62 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Atoms, Pairs, and Safe Selectors",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Recurring over a Flat List",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Rebuilding and Editing Flat Lists",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Arithmetic as Recursion on Natural Numbers",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Following Both Branches of Nested Lists",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Shadows",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Friends and Relations",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Lambda the Ultimate",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Recursion, Termination, and Self-Reference",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. How an Evaluator Gives Forms Meaning",
+    "part": "Chapters"
+  },
+  {
+    "file": "docs/intermission.md",
+    "title": "Intermission",
+    "part": "Intermission"
+  }
+]
